@@ -1,8 +1,20 @@
 # Image Generation Skill for Microsoft Foundry MAI-Image
 
+![imagegen-mai 橫幅，蜂鳥與繪圖筆環繞顯示技能名稱的終端機](assets/imagegen-mai.png)
+
 此 skill 供 AI coding agent（GitHub Copilot CLI、Codex 等）使用，藉由 Microsoft Foundry 上的 MAI-Image 系列模型產生或編輯點陣圖影像，例如網站 hero image、產品圖、遊戲素材、UI mockup、插圖、海報與資訊圖表。
 
 預設模型為 `MAI-Image-2.6-Flash`。本專案只支援 MAI-Image 系列；若要使用 Azure OpenAI 的 GPT Image 模型，請改用同層的 `imagegen-aoai` 專案。
+
+## 安裝技能
+
+先安裝 Node.js 與 npm，再從要使用技能的專案根目錄執行下列指令，依提示選擇要使用的 AI 助理。
+
+```bash
+npx skills add doggy8088/imagegen-mai
+```
+
+若要讓同一帳號下的所有專案都能使用此技能，請在指令末尾加上 `-g`。安裝後，請依照[環境變數設定](#環境變數設定)設定連線資訊。若要產生縮圖或去背，請在技能安裝目錄中[安裝相依套件](#安裝相依套件)。
 
 ## 功能特色
 
@@ -39,6 +51,7 @@
 ├── agents/
 │   └── openai.yaml
 ├── assets/
+│   ├── imagegen-mai.png
 │   ├── imagegen.png
 │   └── imagegen-small.svg
 ├── references/
